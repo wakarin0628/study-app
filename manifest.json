@@ -1,1 +1,23 @@
-{"name":"勉強アプリ","short_name":"勉強","start_url":"./","display":"standalone","background_color":"#f5f6f8","theme_color":"#2563eb","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
+{
+ "name": "わか勉強",
+ "short_name": "わか勉強",
+ "id": "/study-app/",
+ "start_url": "/study-app/",
+ "scope": "/study-app/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
+ "lang": "ja",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
