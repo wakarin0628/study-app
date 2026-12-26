@@ -9,3 +9,4 @@ window.FIREBASE_CONFIG = {
   appId: "1:1034377265024:web:224fa69846bb9b6eed4b65",
   measurementId: "G-CJCN63EJGZ"
 };
+window.PUSH_URL = 'https://waka-push.shougun53.workers.dev';
